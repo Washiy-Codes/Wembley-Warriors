@@ -1,5 +1,4 @@
 # Wembly Warriors
-
 A simple yet dynamic **team roster app** that allows users to view players by their positions — forwards, defenders, midfielders, and goalkeepers — or by those who have nicknames.  
 Built with **HTML, CSS, and JavaScript**, this project showcases object manipulation, filtering, and DOM rendering in action.
 ---
