@@ -5,11 +5,6 @@ Built with **HTML, CSS, and JavaScript**, this project showcases object manipula
 
 ---
 
-## Features
--  Display team details such as name, sport, year, and head coach  
--  Filter players by position (Forward, Midfielder, Defender, Goalkeeper)  
--  View players with cool nicknames  
--  Simple and responsive player card layout  
 
 ---
 
